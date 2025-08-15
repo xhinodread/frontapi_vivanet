@@ -1,0 +1,143 @@
+.popupContent {
+  /* font-size: 12px; */
+  margin: auto;
+  background: #b68639;
+  /* width: 100%; */
+  /* width: 70cqi; */
+  width: 55em;
+  padding: 5px;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.9), 0 6px 20px 0 rgba(0, 0, 0, 0.9);
+}
+
+.popupContent>.header {
+  width: 100%;
+  border-bottom: 1px solid gray;
+  font-size: 18px;
+  text-align: center;
+  padding: 5px;
+}
+
+.popupContent>.actions {
+  width: 50%;
+  display: flex;
+  /* align-items: end; */
+  justify-content: space-around;
+  gap: 5px;
+  /* padding: 10px 5px; */
+  margin: auto;
+  text-align: center;
+  /* background:#63ce9c; */
+
+}
+
+.actions>.button {
+  /* padding: 10px 20px; */
+  margin: 5px;
+  border: 1px solid #744e16;
+  background-color: #cc8b29;
+
+  /* transition: border-color 0.25s; */
+  transition: background-color 0.3s ease;
+
+}
+
+.button:hover {
+  /* border-color: #646cff; */
+  background-color: #6e5319;
+}
+
+.popupContent>.content {
+  width: 100%;
+  padding: 10px 5px;
+}
+
+.carritoVacio{
+  text-align: center;
+}
+
+/********************/
+
+.ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cartItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+  padding: 5px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: row;
+  width: 80%;
+  /* background-color: #6e5319; */
+}
+
+.itemImage img {
+  max-width: 90px;
+  height: auto;
+  margin-right: 20px;
+  border-radius: 50%;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.itemImage img:hover {
+  transform: scale(1.1);
+}
+
+.itemDetails {
+  flex: 1;
+  display: inline;
+}
+
+.cartItem h3 {
+  display: inline;
+  font-size: 1.4rem;
+  margin: 0;
+  color: #333333;
+}
+
+.cartItem p {
+  font-size: 1.1rem;
+  color: #f7f5f5;
+  margin: 5px 0;
+}
+
+.removeButton {
+  background-color: transparent;
+  color: transparent;
+  text-shadow: 0 0 0 red;
+  margin-left: 20px;
+  padding: 1px;
+  font-size: 2rem;
+}
+
+@media (max-width: 467px) {
+
+  .popupContent {
+    /* width: 100%; */
+    width: 20em;
+  }
+
+  .cartItem h3 {
+    font-size: .8rem;
+  }
+
+  .cartItem p {
+    font-size: 1rem;
+  }
+
+  .itemInfo {
+    width: 80%;
+  }
+
+}

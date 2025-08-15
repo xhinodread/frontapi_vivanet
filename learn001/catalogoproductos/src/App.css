@@ -1,0 +1,123 @@
+/* App.css */
+
+/* body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+
+} */
+
+h1 {
+  text-align: left;
+  color: #7e7973;
+  padding: 20px 0;
+  background-color: #fff;
+  border-bottom: 2px solid #969090;
+  font-family: 'Dancing Script';
+  font-size: 3.2em;
+
+  /* margin-top: -10px; */
+  margin-bottom: 10px;
+  padding-left: 30px;
+}
+
+.decora_arriba {
+  width: 50px;
+  height: 50px;
+  border-top: 2px solid #b7afa5;
+  border-left: 2px solid #b7afa5;
+  margin-top: 5px;
+  margin-left: 20px;
+  float: left;
+}
+
+.decora_abajo {
+  width: 50px;
+  height: 50px;
+  border-bottom: 2px solid #b7afa5;
+  border-right: 2px solid #b7afa5;
+  margin-left: 94%;
+}
+
+.abajo {
+  /* width: 50px; */
+  height: 10px;
+}
+
+
+.floating-button {
+  border-radius: 30px;
+  border: 1px solid #7e7973;
+  /* height: 15%; */
+  display: scroll;
+  position: fixed;
+  /* bottom:400px; */
+  bottom: 72%;
+  right: 10px;
+  background-color: #e9da98;
+  /* Color de fondo al pasar el ratón */
+  color: black;
+  transition: background-color 0.25s;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.514), 0 6px 20px 0 rgba(0, 0, 0, 0.514);
+}
+
+.floating-button_ {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 1000;
+  /* Asegura que el botón esté por encima de otros elementos */
+}
+
+.floating-button:hover {
+  background-color: #927e22;
+  /* Color de fondo al pasar el ratón */
+}
+
+
+#popup-root>div {
+  overflow-y: scroll;
+  box-shadow: inset 0 0 6px #f8fbff;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.7em;
+  }
+
+  .decora_arriba {
+    width: 15px;
+    height: 15px;
+    border-width: medium;
+    border-top: 2px solid #b7afa5;
+    border-left: 2px solid #b7afa5;
+    margin-top: 10px;
+    margin-left: 20px;
+    float: left;
+  }
+
+  .decora_abajo {
+    width: 15px;
+    height: 15px;
+  }
+
+  .floating-button {
+    /* bottom:690px; */
+    bottom: 86%;
+
+  }
+
+
+  #popup-root>div {
+    overflow-y: scroll;
+  }
+
+}

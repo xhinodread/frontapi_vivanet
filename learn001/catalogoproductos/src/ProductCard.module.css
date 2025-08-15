@@ -1,0 +1,91 @@
+.productCard {
+border: 5px solid #ddd;
+border-radius: 8px;
+padding: 0; 
+text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+/* Remove padding from the card itself /
+text-align: center;
+background-color: #fff;
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+display: flex;
+flex-direction: column;
+/ Remove space-between to allow image to take full height */
+}
+
+.productImage {
+  width: 96%;
+  height: 200px; /* Establece una altura inicial, puedes ajustarla /
+  / Cubre el espacio manteniendo la proporción /
+  border-radius: 8px 8px 0 0; / Bordes redondeados solo en la parte superior /
+  margin-bottom: 0; / Remove margin below the image */
+  object-fit: cover;
+  padding: 5px;
+  margin-bottom: 0;
+}
+
+.productName {
+    text-align: center;
+    font-size: 1.2em;
+    margin-top: 8px;
+    margin-bottom: -6px;
+     /* Add some top margin for the name /
+    margin-bottom: 5px;
+    padding: 0 15px; / Add some horizontal padding for the name */
+    color: #7e7973;
+    /* font-family: 'Dancing Script'; */
+    font-weight:bolder;
+}
+
+.productDescription {
+  font-size: 0.9em; /* Un poco más pequeño que el nombre y precio */
+  color: #666; /* Un color gris para la descripción */
+  margin-top: 2px;
+  margin-bottom: 1px; /* Margen inferior para separar del precio */
+  padding: 0 15px;
+  line-height: 1.4; /* Espacio entre líneas para mejor lectura */
+  /* Propiedades para la responsividad de la descripción */
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* Limita la descripción a 2 líneas */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Añade puntos suspensivos si el texto es muy largo */
+  padding: 0 20px;
+}
+
+.productPrice {
+font-size: 1.1em;
+color: #4a5866; 
+margin-top: 5px; /* Añadido un pequeño margen superior si no lo tenía */
+margin-bottom: 10px;/* Un color azul para el precio /
+font-weight: bold;
+margin-bottom: 10px;
+ / Add some horizontal padding for the price */
+ padding: 0 15px;
+}
+
+.addToCartButton {
+    background-color: #cc8b29; /* Un color verde para el botón /
+    color: white;
+  border: none;
+  border-radius: 5px; /* Bordes redondeados para el botón */
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+  margin-top: auto; /* Empuja el botón hacia abajo si hay espacio vertical */
+  width: auto; /* Permitir que el ancho se ajuste al contenido, no al 100% */
+  /* margin-left: auto; y margin-right: auto; también funcionarían si no usamos align-items en el padre */
+  display: block; /* Asegura que 'margin: auto' horizontal funcione */
+  margin-left: auto; /* Centra el botón */
+  margin-right: auto; /* Centra el botón */
+  margin-bottom: 15px; 
+}
+
+.addToCartButton:hover {
+background-color: #6e5319;
+}
